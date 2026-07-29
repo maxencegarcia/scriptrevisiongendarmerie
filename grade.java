@@ -198,7 +198,7 @@ public class grade {
         JFrame fenetre = new JFrame("Affichage de l'image");
         fenetre.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         fenetre.setSize(400, 300);
-        String cheminImage = "/home/debianfixe/Images/grade/" + grade + ".png";
+        String cheminImage = grade + ".png";
         ImageIcon icone = new ImageIcon(cheminImage);
         JLabel labelImage = new JLabel(icone);
         fenetre.add(labelImage);
